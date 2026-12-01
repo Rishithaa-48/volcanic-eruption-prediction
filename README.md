@@ -1,7 +1,5 @@
 # Modeling Volcanic Eruptions
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rishithaa-48/volcanic-eruption-prediction/blob/main/notebooks/volcanic_eruption_prediction.ipynb)
-
 Forecasting when a volcano will erupt and how strong the eruption will be, using tilt time-series and physical parameters from ten volcanoes. Semester project at Mahindra University (December 2025).
 
 ## Problem
