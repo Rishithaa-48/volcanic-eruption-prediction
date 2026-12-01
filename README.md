@@ -1,6 +1,6 @@
 # Modeling Volcanic Eruptions
 
-Forecasting when a volcano will erupt and how strong the eruption will be, using tilt time-series and physical parameters from ten volcanoes. Semester project at Mahindra University (December 2025).
+Forecasting when a volcano will erupt and how strong the eruption will be, using tilt time-series and physical parameters from ten volcanoes. 
 
 ## Problem
 1. **Time to eruption:** how much time remains before an eruption.
